@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Guide – Standby Pay</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;background:light-dark(#fff,#1b1a24);color:light-dark(#1e1a36,#eceaf5);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{background:#3b2f86}
+header div,main{max-width:44rem;margin:auto;padding-inline:20px}
+header div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px}
+header a{color:#fff;text-decoration:none;padding-block:14px}
+header b{display:flex;align-items:center;gap:6px;font-size:20px}header svg{width:34px}
+nav{display:flex;gap:20px}nav a[aria-current]{box-shadow:inset 0 -4px #ff7d9c;font-weight:600}
+main{padding-block:32px 80px}
+h1{font-size:34px;line-height:1.15;margin:0 0 12px;letter-spacing:-.01em}h2{font-size:21px;margin:36px 0 8px}
+p,ul,ol{margin:0 0 12px}li{margin-bottom:6px}
+main a{color:light-dark(#4b3cb0,#b3a7ff)}
+:focus-visible{outline:3px solid #ff7d9c;outline-offset:2px}
+</style>
+</head>
+<body>
+<header><div><a href="index.html"><b><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144"><path d="M96 88A40 40 0 1 1 62 32a32 32 0 0 0 34 56z" fill="#ffd2dc"/><g fill="#ff7d9c"><rect x="84" y="100" width="9" height="16" rx="3"/><rect x="98" y="90" width="9" height="26" rx="3"/><rect x="112" y="78" width="9" height="38" rx="3"/></g></svg>
+Standby Pay</b></a><nav><a href="index.html" aria-current=page>Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="dpa.html">Data processing</a></nav></div></header>
+<main>
+<h1>Guide</h1>
+<p>Standby Pay turns your Jira Service Management on-call schedules into hours and pay.</p>
+<h2>Set up (Jira admin)</h2>
+<ol>
+<li>Open <strong>Apps &gt; Standby Pay</strong> and allow access.</li>
+<li>In <strong>Rules</strong>, set rates per hour, allowances per day, time bands and time zone. The example shows what a night, a weekend and a week are worth.</li>
+<li>Add public holidays for your country, then regional ones.</li>
+<li>Choose which rules apply to each schedule. Untick rotations you do not pay.</li>
+<li>Pick the Jira groups of your payroll managers and save.</li>
+</ol>
+<h2>Every month (payroll manager)</h2>
+<ol>
+<li>Open <strong>Month</strong> and check the notices at the top.</li>
+<li>Click a name to see shifts and how the amount was reached.</li>
+<li>Add call-outs or corrections with a reason.</li>
+<li>Click <strong>Approve month</strong>. Amounts stay fixed from then on.</li>
+<li>Export to Excel or CSV for payroll.</li>
+</ol>
+<h2>How hours are counted</h2>
+<ul>
+<li>Each hour belongs to one band, in this order: holiday, weekend, night, working hours, evening.</li>
+<li>"Evening" is every weekday hour outside night and working hours, so early morning too.</li>
+<li>The daily allowance goes to whoever is on call at the reference time, so one night counts as one day.</li>
+<li>With a pay period starting on day 21, "November" runs from 21 October to 20 November.</li>
+</ul>
+<h2>Questions</h2>
+<p><strong>Someone is missing.</strong> You see only the schedules Jira lets you see. Also check that the shift is assigned to a person and not to a team.</p>
+<p><strong>I cannot approve.</strong> The period must be over, and you must be able to see every paid schedule.</p>
+<p><strong>How far back can I go?</strong> Jira provides shifts for about one year, and none from before a schedule was created. Approved months stay available longer.</p>
+<p><strong>Can I change an approved month?</strong> Yes. Click <strong>Reopen month</strong>, make the change and approve it again.</p>
+<p><strong>Which language does the app use?</strong> The one set in your Jira profile: English or Italian.</p>
+<h2>Support</h2>
+<p>Write to <a href="mailto:standbypay.support@gmail.com">standbypay.support@gmail.com</a>. Please do not send pay data or passwords by email.</p>
+</main>
+</body>
+</html>
